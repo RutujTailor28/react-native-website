@@ -8,3 +8,4 @@ website/build/
 
 sync-api-docs/generatedComponentApiDocs.js
 sync-api-docs/extracted.json
+config.bat
